@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import styled, { ThemeProvider } from "styled-components";
 import { Link } from "gatsby";
 import { Helmet } from "react-helmet";
@@ -65,7 +65,12 @@ const Layout = ({ children }) => {
 
 
   const [themeName, setThemeName] = useState(getInitialTheme);
-    
+
+  useEffect(() => {
+    document.body.style.backgroundColor = "";
+    document.body.style.color = "";
+  }, []);
+
   const toggleTheme = () => {
     setThemeName((prev) => {
       const next = prev === "dark" ? "light" : "dark";

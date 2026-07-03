@@ -8,9 +8,16 @@ const setInitialTheme = `
     var stored = localStorage.getItem('theme');
     var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
     var theme = stored || (prefersDark ? 'dark' : 'light');
+    var isDark = theme === 'dark';
+    var bg = isDark ? '#0d0d0d' : '#ffffff';
+    var fg = isDark ? '#eaeaea' : '#000000';
     var root = document.documentElement;
     root.setAttribute('data-theme', theme);
-    root.style.backgroundColor = theme === 'dark' ? '#0d0d0d' : '#ffffff';
+    root.style.backgroundColor = bg;
+    if (document.body) {
+      document.body.style.backgroundColor = bg;
+      document.body.style.color = fg;
+    }
   } catch (e) {}
 })();
 `;
