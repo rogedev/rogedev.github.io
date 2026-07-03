@@ -32,9 +32,8 @@ const K1 = (COLS * K2 * 3) / (8 * (R1 + R2));
 const AsciiDonut = ({ height = 320 }) => {
   const preRef = useRef(null);
   const theme = useTheme();
-  const color = (theme && theme.text) || "#000000";
-  const background =
-    (theme && (theme.knotClear || theme.background)) || "#ffffff";
+  const color = theme ? "var(--donut-fg)" : "#000000";
+  const background = theme ? "var(--donut-bg)" : "#ffffff";
 
   useEffect(() => {
     const pre = preRef.current;

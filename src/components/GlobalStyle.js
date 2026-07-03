@@ -11,6 +11,13 @@ const GlobalStyle = createGlobalStyle`
   html {
     box-sizing: border-box;
     font-size: 62.5%;
+    --donut-bg: #ffffff;
+    --donut-fg: #000000;
+  }
+
+  html[data-theme="dark"] {
+    --donut-bg: #0d0d0d;
+    --donut-fg: #eaeaea;
   }
 
   body {
