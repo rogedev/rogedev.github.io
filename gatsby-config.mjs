@@ -6,7 +6,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const config = {
   siteMetadata: {
     title: "Rogelio Rivas",
-    description: "Personal portfolio of Rogelio Rivas — Backend Engineer",
+    description:
+      "Rogelio Rivas — Backend Engineer building scalable serverless systems on AWS.",
     siteUrl: "https://rogedev.github.io",
     author: "Rogelio Rivas",
   },

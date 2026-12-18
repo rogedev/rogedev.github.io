@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "gatsby";
 import styled from "styled-components";
 
 import Layout from "../components/Layout";
@@ -17,15 +18,18 @@ const IndexPage = () => (
   <Layout>
     <HeadScene />
     <Bio>
-      <p>Hi, I am Rogelio. I build production backend systems end-to-end.</p>
       <p>
-        I'm a Backend Engineer specializing in AWS serverless architecture and
-        distributed systems, with 5+ years of experience and a strong focus on
-        system design, scalability, and performance optimization — including
-        infrastructure design and CI/CD pipelines.
+        Hi, I'm Rogelio — a backend engineer who builds production systems end
+        to end, from API and data design through infrastructure and deployment.
       </p>
       <p>
-        Currently a Software Engineer at{" "}
+        For 5+ years I've specialized in AWS serverless architecture and
+        distributed systems: designing services that scale, keeping them fast
+        under load, and owning the infrastructure and CI/CD pipelines that ship
+        them.
+      </p>
+      <p>
+        Right now I'm a Software Engineer at{" "}
         <a
           href="https://www.ycombinator.com/companies/pide-directo"
           target="_blank"
@@ -33,7 +37,12 @@ const IndexPage = () => (
         >
           PideDirecto (YC S21)
         </a>
-        , building serverless backend applications on AWS.
+        , where I build serverless backend applications on AWS.
+      </p>
+      <p>
+        Outside of work I tinker with Rust, Swift, and my Neovim setup — a few
+        of those experiments live on the <Link to="/projects">projects</Link>{" "}
+        page.
       </p>
       <p>
         You can find me on{" "}

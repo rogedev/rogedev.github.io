@@ -62,8 +62,6 @@ const getInitialTheme = () => {
 };
 
 const Layout = ({ children }) => {
-
-
   const [themeName, setThemeName] = useState(getInitialTheme);
 
   useEffect(() => {
@@ -100,12 +98,12 @@ const Layout = ({ children }) => {
           <title>Rogelio Rivas</title>
           <meta
             name="description"
-            content="Personal portfolio of Rogelio Rivas — Backend Engineer"
+            content="Rogelio Rivas — Backend Engineer building scalable serverless systems on AWS."
           />
           <meta property="og:title" content="Rogelio Rivas" />
           <meta
             property="og:description"
-            content="Backend Engineer — AWS serverless & distributed systems"
+            content="Backend Engineer building scalable serverless and distributed systems on AWS."
           />
           <meta property="og:type" content="website" />
           <meta property="og:url" content="https://rogedev.github.io" />
